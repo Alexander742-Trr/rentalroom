@@ -1,0 +1,5 @@
+[2026-03-07 17:06:11] [ERROR] mail(): Failed to connect to mailserver at &quot;localhost&quot; port 25, verify your &quot;SMTP&quot; and &quot;smtp_port&quot; setting in php.ini or use ini_set() in H:\xampp\htdocs\rentalroom\admin\mass-email.php:42
+[2026-03-07 17:06:13] [ERROR] mail(): Failed to connect to mailserver at &quot;localhost&quot; port 25, verify your &quot;SMTP&quot; and &quot;smtp_port&quot; setting in php.ini or use ini_set() in H:\xampp\htdocs\rentalroom\admin\mass-email.php:42
+[2026-03-07 17:06:15] [ERROR] mail(): Failed to connect to mailserver at &quot;localhost&quot; port 25, verify your &quot;SMTP&quot; and &quot;smtp_port&quot; setting in php.ini or use ini_set() in H:\xampp\htdocs\rentalroom\admin\mass-email.php:42
+[2026-03-07 17:16:57] [ERROR] mail(): Failed to connect to mailserver at &quot;localhost&quot; port 25, verify your &quot;SMTP&quot; and &quot;smtp_port&quot; setting in php.ini or use ini_set() in H:\xampp\htdocs\rentalroom\admin\reply-ticket.php:39
+[2026-03-08 15:31:19] [EXCEPTION] Call to a member function execute() on bool in D:\Program Files\XAMPP\htdocs\rentalroom\index.php:36

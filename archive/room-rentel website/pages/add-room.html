@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Add Room | Roomify</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="../assests/css/add-room.css">
+</head>
+<body>
+
+<div class="layout">
+
+  <!-- ===== SIDEBAR ===== -->
+  <aside class="sidebar">
+    <h2 class="logo">Roomify</h2>
+    <nav>
+      <a href="owner-dashboard.html">Dashboard</a>
+      <a href="add-room.html" class="active">Add Room</a>
+      <a href="#">My Rooms</a>
+      <a href="#">Logout</a>
+    </nav>
+  </aside>
+
+  <!-- ===== MAIN ===== -->
+  <main class="main">
+    <header class="topbar">
+      <h1>Add New Room</h1>
+    </header>
+
+    <form class="form-card">
+
+      <div class="grid">
+        <div class="field">
+          <label>Room Title</label>
+          <input type="text" placeholder="1 BHK Room">
+        </div>
+
+        <div class="field">
+          <label>Price (₹)</label>
+          <input type="number" placeholder="8000">
+        </div>
+
+        <div class="field">
+          <label>City</label>
+          <input type="text" placeholder="Delhi">
+        </div>
+
+        <div class="field">
+          <label>Area</label>
+          <input type="text" placeholder="Rohini">
+        </div>
+      </div>
+
+      <div class="field">
+        <label>Description</label>
+        <textarea rows="4" placeholder="Room details, facilities, nearby places..."></textarea>
+      </div>
+
+      <div class="field">
+        <label>Upload Photos</label>
+        <div class="upload-box">
+            <input type="file" multiple id="roomImages">
+          <span>Click or drag images here</span>
+        </div>
+        <!-- Image Preview -->
+     <div class="preview" id="imagePreview"></div>
+      </div>
+
+      <button class="submit-btn">Submit Room</button>
+
+    </form>
+  </main>
+
+</div>
+ <script src="../js/add-room.js"></script>
+</body>
+</html>

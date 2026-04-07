@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Background */
+.auth-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #4F46E5, #22C55E);
+}
+
+/* Card */
+.auth-card {
+    background: #fff;
+    padding: 35px;
+    width: 360px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+/* Heading */
+.auth-card h2 {
+    margin-bottom: 5px;
+    color: #111827;
+}
+
+.auth-card p {
+    margin-bottom: 20px;
+    color: #6B7280;
+    font-size: 14px;
+}
+
+/* Inputs */
+.auth-card input[type="text"],
+.auth-card input[type="email"],
+.auth-card input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #D1D5DB;
+    outline: none;
+}
+
+.auth-card input:focus {
+    border-color: #4F46E5;
+}
+
+/* Role selection */
+.role-box {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.role-box label {
+    cursor: pointer;
+}
+
+/* Button */
+.auth-card button {
+    width: 100%;
+    padding: 12px;
+    background: #161617;
+    border: none;
+    color: white;
+    font-size: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.auth-card button:hover {
+    background: #0f0f10;
+}
+
+/* Switch link */
+.switch {
+    display: block;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.switch a {
+    color: #161618;
+    text-decoration: none;
+    font-weight: 600;
+}

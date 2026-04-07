@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Roomify – Find Your Room</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../assests/css/main.css">
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
+    <div class="logo">Roomify</div>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Browse Rooms</a>
+        <a href="../pages/login.html">Login</a>
+        <a href="../pages/register.html" class="btn">Register</a>
+    </nav>
+</header>
+
+<!-- ================= HERO SECTION ================= -->
+<section class="hero">
+    <h1>Find Your Perfect Room</h1>
+    <p>Search rooms by location, price & comfort</p>
+
+    <div class="search-box">
+        <input type="text" placeholder="Enter city or area">
+        <button>Search</button>
+    </div>
+</section>
+
+<!-- ================= ROOM LIST ================= -->
+<section class="rooms">
+    <h2>Available Rooms</h2>
+    <div class="room-grid">
+
+        <!-- Room Card -->
+        <div class="room-card">
+            <img src="image2.jpg" alt="Room">
+            <div class="room-info">
+                <h3>1 BHK Room</h3>
+                <p>Delhi, Rohini</p>
+                <span class="price">₹8,000 / month</span>
+                <button class="view-btn" onclick="window.location.href='../pages2/room-details.html'">View Details</button>
+            </div>
+        </div>
+
+        <div class="room-card">
+            <img src="OIP.webp" alt="Room">
+            <div class="room-info">
+                <h3>PG Room</h3>
+                <p>Noida, Sector 62</p>
+                <span class="price">₹6,000 / month</span>
+                <button class="view-btn" onclick="window.location.href='../pages2/room-details.html'">View Details</button>
+            </div>
+        </div>
+
+        <div class="room-card">
+            <img src="pexels-fotoaibe-1669799.jpg" alt="Room">
+            <div class="room-info">
+                <h3>2 BHK Flat</h3>
+                <p>Gurgaon</p>
+                <span class="price">₹15,000 / month</span>
+                <button class="view-btn" onclick="window.location.href='../pages2/room-details.html'">View Details</button>
+            </div>
+        </div>
+
+    </div>
+</section>
+<script src="../assests/js/buyer-home.js"></script>
+</body>
+</html>

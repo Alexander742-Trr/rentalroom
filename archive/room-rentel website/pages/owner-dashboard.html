@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Owner Dashboard | Roomify</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../assests/css/dashboard.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <!-- ===== SIDEBAR ===== -->
+    <aside class="sidebar">
+        <h2 class="logo">Roomify</h2>
+
+        <nav>
+            <a href="owner-dashboard.html" class="active">Dashboard</a>
+            <a href="add-room.html">Add Room</a>
+            <a href="my-rooms.html">My Rooms</a>
+            <a href="#">Logout</a>
+        </nav>
+    </aside>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <main class="main">
+
+        <!-- Top Bar -->
+        <header class="topbar">
+            <h1>Owner Dashboard</h1>
+           <button class="add-btn" onclick="window.location.href='add-room.html'">+ Add New Room
+     </button>
+
+        </header>
+
+        <!-- Stats Cards -->
+        <section class="stats">
+             <div class="card">
+               <h3 id="totalRooms">0</h3>
+         <p>Total Rooms</p>
+            </div>
+
+             <div class="card">
+              <h3 id="activeRooms">0</h3>
+          <p>Active Listings</p>
+        </div>
+
+        <div class="card">
+          <h3 id="totalViews">0</h3>
+         <p>Total Views</p>
+         </div>
+        </section>
+
+
+        <!-- My Rooms -->
+        <section class="rooms">
+            <h2>My Rooms</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Room</th>
+                        <th>Location</th>
+                        <th>Price</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+  <tr>
+    <td>1 BHK Room</td>
+    <td>Delhi, Rohini</td>
+    <td>₹8,000</td>
+    <td class="active">Active</td>
+    <td>
+      <button class="edit-btn" data-id="1">Edit</button>
+      <button class="delete-btn" data-id="1">Delete</button>
+    </td>
+  </tr>
+
+  <tr>
+    <td>PG Room</td>
+    <td>Noida</td>
+    <td>₹6,000</td>
+    <td class="inactive">Inactive</td>
+    <td>
+      <button class="edit-btn" data-id="2">Edit</button>
+      <button class="delete-btn" data-id="2">Delete</button>
+    </td>
+  </tr>
+</tbody>
+
+                  
+            </table>
+        </section>
+        
+
+    </main>
+</div>
+<script src="../assests/js/dashboard.js"></script>
+
+</body>
+</html>

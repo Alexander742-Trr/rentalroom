@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Edit Room | Roomify</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assests/css/edit-room.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Edit Room</h2>
+
+  <form id="editRoomForm">
+    <!-- hidden room id -->
+    <input type="hidden" id="roomId">
+
+    <label>Room Name</label>
+    <input type="text" id="roomName" required>
+
+    <label>Location</label>
+    <input type="text" id="location" required>
+
+    <label>Price (₹)</label>
+    <input type="number" id="price" required>
+
+    <label>Status</label>
+    <select id="status">
+      <option value="Active">Active</option>
+      <option value="Inactive">Inactive</option>
+    </select>
+
+    <button type="submit">Update Room</button>
+  </form>
+</div>
+
+<script src="../js/edit-room.js"></script>
+</body>
+</html>
+

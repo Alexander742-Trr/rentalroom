@@ -1,0 +1,139 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+.layout{
+  display:flex;
+  min-height:100vh;
+  background:#F9FAFB;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar{
+  width:230px;
+  background:#131314;
+  color:#fff;
+  padding:30px 20px;
+}
+
+.logo{
+  text-align:center;
+  margin-bottom:40px;
+}
+
+.sidebar nav a{
+  display:block;
+  color:#fff;
+  text-decoration:none;
+  padding:12px;
+  border-radius:8px;
+  margin-bottom:10px;
+  font-size:14px;
+}
+
+.sidebar nav a:hover,
+.sidebar nav .active{
+  background:rgba(255,255,255,0.2);
+}
+
+/* ===== MAIN ===== */
+.main{
+  flex:1;
+  padding:30px 40px;
+}
+
+.topbar h1{
+  margin-bottom:20px;
+}
+
+/* ===== FORM ===== */
+.form-card{
+  background:#fff;
+  padding:30px;
+  border-radius:12px;
+  box-shadow:0 10px 20px rgba(0,0,0,0.08);
+  max-width:900px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+
+.field{
+  margin-bottom:20px;
+}
+
+label{
+  display:block;
+  font-size:14px;
+  margin-bottom:6px;
+  color:#374151;
+}
+
+input, textarea{
+  width:100%;
+  padding:12px;
+  border-radius:8px;
+  border:1px solid #D1D5DB;
+  outline:none;
+}
+
+input:focus, textarea:focus{
+  border-color:#151517;
+}
+
+/* Upload */
+.upload-box{
+  border:2px dashed #CBD5E1;
+  padding:25px;
+  text-align:center;
+  border-radius:10px;
+  color:#6B7280;
+}
+
+.upload-box input{
+  display:block;
+  margin:0 auto 10px;
+}
+
+/* Button */
+.submit-btn{
+  background:#22C55E;
+  color:#fff;
+  border:none;
+  padding:14px 28px;
+  border-radius:8px;
+  font-size:16px;
+  cursor:pointer;
+}
+
+.submit-btn:hover{
+  background:#16A34A;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:900px){
+  .layout{flex-direction:column;}
+  .sidebar{width:100%; display:flex; justify-content:space-around;}
+  .sidebar nav{display:flex; gap:10px;}
+}
+/* ===== IMAGE PREVIEW ===== */
+.preview{
+  display:flex;
+  gap:10px;
+  margin-top:15px;
+  flex-wrap:wrap;
+}
+
+.preview img{
+  width:120px;
+  height:90px;
+  object-fit:cover;
+  border-radius:8px;
+  box-shadow:0 4px 8px rgba(0,0,0,0.1);
+}

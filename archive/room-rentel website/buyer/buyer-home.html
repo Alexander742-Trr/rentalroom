@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Roomify | Find Your Room</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="../assests/css/main.css">
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
+  <div class="logo">Roomify</div>
+  <nav>
+    <a href="../pages2/index.html" class="active">Home</a>
+    <a href="../buyer/save-room.html">Saved Rooms</a>
+    <a href="../pages/login.html">Login</a>
+    <a href="../pages/register.html" class="btn">Register</a>
+  </nav>
+</header>
+
+<!-- ================= HERO SECTION ================= -->
+<section class="hero">
+  <h1>Find Your Perfect Room</h1>
+  <p>Search rooms by location, price & comfort</p>
+
+  <div class="search-box">
+    <input 
+      type="text" 
+      id="searchLocation" 
+      placeholder="Enter city or area">
+    <button onclick="searchRooms()">Search</button>
+  </div>
+</section>
+
+<!-- ================= ROOM LIST ================= -->
+<section class="rooms">
+  <h2>Available Rooms</h2>
+
+  <!-- JS yahin room cards inject karega -->
+  <div class="room-grid" id="roomList">
+    <!-- Dynamic Room Cards -->
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <p>© 2026 Roomify. All rights reserved.</p>
+</footer>
+
+<!-- ================= JS ================= -->
+<script src="../assests/js/buyer-home.js" defer></script>
+
+</body>
+</html>
